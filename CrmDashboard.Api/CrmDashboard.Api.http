@@ -1,0 +1,6 @@
+@CrmDashboard.Api_HostAddress = http://localhost:5090
+
+GET {{CrmDashboard.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
